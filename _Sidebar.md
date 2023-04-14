@@ -1,1 +1,1 @@
-[[test|home123.md]]
+[[test|home123]]
